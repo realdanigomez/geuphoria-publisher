@@ -1062,6 +1062,10 @@
     "reel": "18103157591463302",
     "yt_reel": "1Q7WhO3oI9o",
     "carousel": "17893256115468813",
-    "longform_clip": "17955892299342186"
+    "longform_clip": "17955892299342186",
+    "yt_longform_clip": {
+      "claimed_at": "2026-11-29T19:06:16.173873Z",
+      "claimed_by": "46298875380:1"
+    }
   }
 }
