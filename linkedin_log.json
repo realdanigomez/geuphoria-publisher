@@ -473,5 +473,15 @@
   "status": "posted",
   "urn": "urn:li:ugcPost:7533300572922363904",
   "at": "2026-11-30T18:46:02.301970-04:00"
+ },
+ "2026-11-30|doc_clip|edit-with-ai-skill": {
+  "status": "posted",
+  "urn": "urn:li:ugcPost:7533490566530170880",
+  "at": "2026-12-01T07:21:28.834255-04:00"
+ },
+ "2026-12-01|longform_clip_bonus|roleplay-sales-calls": {
+  "status": "posted",
+  "urn": "urn:li:ugcPost:7533490606287986688",
+  "at": "2026-12-01T07:21:28.834255-04:00"
  }
 }
