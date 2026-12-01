@@ -1084,6 +1084,10 @@
   "2026-12-01": {
     "longform_clip_bonus": "18115187927610144",
     "yt_longform_clip_bonus": "_BMh_J4VzCk",
-    "carousel": "18188620990426432"
+    "carousel": "18188620990426432",
+    "longform_clip": {
+      "claimed_at": "2026-12-01T19:05:37.245453Z",
+      "claimed_by": "46722277949:1"
+    }
   }
 }
