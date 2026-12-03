@@ -1100,6 +1100,10 @@
     "carousel_2": "18038722922912575"
   },
   "2026-12-03": {
-    "yt_reel": "OuOOGlLCJT0"
+    "yt_reel": "OuOOGlLCJT0",
+    "reel": {
+      "claimed_at": "2026-12-03T12:10:33.508248Z",
+      "claimed_by": "47102984135:1"
+    }
   }
 }
