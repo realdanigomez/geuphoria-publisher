@@ -1113,6 +1113,10 @@
   },
   "2026-12-05": {
     "reel": "17908349820605355",
-    "yt_reel": "JEaf0A2tpkQ"
+    "yt_reel": "JEaf0A2tpkQ",
+    "carousel": {
+      "claimed_at": "2026-12-05T16:05:26.937538Z",
+      "claimed_by": "47539930061:1"
+    }
   }
 }
